@@ -39,6 +39,22 @@ no network.
   quantum-encryption FUD and forced liquidations; the bounce to ~$44,600
   came only after OpenAI and Anthropic downplayed the quantum threat.
 
+## Candidates considered
+
+- **$41,500 (the support itself):** rejected — that prices a retest of
+  the capitulation low with no bounce at all, yet BTC had already
+  rebounded to ~$44,600 on 5 December once the quantum-encryption FUD
+  was downplayed; a close pinned exactly on support ignores that
+  relief bid.
+- **$45,500 (the 4 December close):** rejected — reclaiming the prior
+  close needs buyers to absorb record November ETF outflows ahead of
+  the Fed's 8–9 December meeting, and nothing in the flow data says
+  they will; that level is resistance, not a magnet, this week.
+- **$43,575 (chosen):** exactly $41,500 × 1.05 — a 5% bounce off the
+  capitulation low that stalls beneath $45,500, so the number is the
+  mechanism (relief bounce, thin bids into the Fed) expressed as a
+  price rather than a round guess between two levels.
+
 ## Run
 
 ```sh
